@@ -2,7 +2,7 @@
 
 An early version, for Windows. Things are missing, and things will change.
 
-**[Download the game](https://github.com/MatthewBehrens/factory-defense/releases/latest/download/Factory-Defense.zip)** (213 MB)
+**[Download the game](https://github.com/MatthewBehrens/factory-defense/releases/latest/download/Factory-Defense.zip)** (219 MB)
 
 1. Unpack the whole zip file into a folder. The game doesn't start from inside the zip.
 2. Open `Factory Defense.exe`.
